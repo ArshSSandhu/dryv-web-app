@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-gray-50 font-sans; }
+
+.btn-primary { @apply bg-brand-500 text-white px-4 py-2 rounded hover:opacity-95 transition; }
+.card { @apply bg-white rounded shadow p-4 }
+.btn-danger { @apply bg-primary-500 text-white px-4 py-2 rounded shadow hover:shadow-lg transition transform hover:-translate-y-0.5 }
+.section-divider { @apply h-0.5 bg-gradient-to-r from-ui-900/40 to-transparent my-6 }
+.hero-overlay { @apply bg-black/50 }
+.section-padding { @apply py-8 px-4 md:py-12 md:px-8 }

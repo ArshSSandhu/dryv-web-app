@@ -1,0 +1,1 @@
+Developer notes:\n- Run `npm install` then `npm run dev` to start the dev server.\n- Tailwind is configured in `tailwind.config.cjs`.\n- LocalStorage keys: `dryv_profile`, `dryv_posts`.\n
